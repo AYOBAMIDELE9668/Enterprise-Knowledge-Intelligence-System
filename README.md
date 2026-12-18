@@ -590,7 +590,7 @@ It also established a foundation for exploring advanced retrieval techniques and
 
 ## 18. Author
 
-**Peace Anyasi**
+**Anyasi Ayobamidele Peace **
 
 AI Engineer | Data Scientist | Machine Learning Engineer
 
